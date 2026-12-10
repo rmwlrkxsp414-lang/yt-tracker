@@ -1,13 +1,5 @@
 {
   "videos": {
-    "vBdmD1LqKTc": {
-      "channelId": "UC-PesB-LwxqaWmuhHtk5RGQ",
-      "channelName": "요즘셀럽",
-      "title": "어셔 챌린지 유행시켰던 전설의 외국셀럽 ㄷㄷ",
-      "publishedAt": "2025-10-24T09:50:29Z",
-      "firstSeen": "2026-06-30T21:17:55.877Z",
-      "discoveredVia": "요즘 유행"
-    },
     "zHbUp6RWjCQ": {
       "channelId": "UC_ZQIMpytH7GpxI_it-2PLw",
       "channelName": "먹스타선장 맛고양",
@@ -7999,6 +7991,14 @@
       "publishedAt": "2026-09-02T09:00:09Z",
       "firstSeen": "2026-12-10T00:33:49.012Z",
       "discoveredVia": "쇼핑 쇼츠 리뷰"
+    },
+    "OmfuwDMkOZU": {
+      "channelId": "UChdvf2uEGahgQvDyarQBeIA",
+      "channelName": "살림써봄",
+      "title": "자취하면서 광명 찾은 꿀템 BEST 2",
+      "publishedAt": "2025-04-17T09:30:15Z",
+      "firstSeen": "2026-12-10T20:33:11.569Z",
+      "discoveredVia": "쿠팡 꿀템"
     }
   }
 }
