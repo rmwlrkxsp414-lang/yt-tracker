@@ -1,13 +1,5 @@
 {
   "videos": {
-    "qbU93EGPGCc": {
-      "channelId": "UC9K0hwfvDQJQJJKyrbgi8zQ",
-      "channelName": "팝픽",
-      "title": "제이홉도 못 참은 요즘 유행 #방탄소년단 #bts",
-      "publishedAt": "2026-06-11T12:12:41Z",
-      "firstSeen": "2026-07-03T18:53:37.021Z",
-      "discoveredVia": "요즘 유행"
-    },
     "ScK-sJqvA7g": {
       "channelId": "UCvZabBp5IFf-dhv71ppWFpA",
       "channelName": "득템서랍",
@@ -7998,6 +7990,14 @@
       "title": "요즘 유행 디기디기춤, 끝판왕이 나타났다",
       "publishedAt": "2026-06-23T22:05:24Z",
       "firstSeen": "2026-12-20T03:34:55.453Z",
+      "discoveredVia": "요즘 유행"
+    },
+    "Tmo975EywIE": {
+      "channelId": "UCYyNjg7m8qs8JAvfZjswLIg",
+      "channelName": "못장사못장사",
+      "title": "요즘 유행중인 키보드",
+      "publishedAt": "2025-12-18T11:19:41Z",
+      "firstSeen": "2026-12-20T10:34:00.816Z",
       "discoveredVia": "요즘 유행"
     }
   }
